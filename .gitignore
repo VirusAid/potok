@@ -1,0 +1,27 @@
+# Build
+/build/
+/build_test.exe
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Misc
+*.log
