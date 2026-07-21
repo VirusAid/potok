@@ -12,8 +12,6 @@
   <img alt="tests" src="https://img.shields.io/badge/tests-12%20passing-brightgreen.svg">
 </p>
 
-> *potok* (поток) is Russian for "flow / stream" — and also "thread".
-
 ---
 
 ## What is it?
